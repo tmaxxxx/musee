@@ -8,7 +8,11 @@ if ! command -v swiftc >/dev/null; then echo "Il faut les outils de développeme
 APP="Tableau.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources/images"
-swiftc -O -swift-version 5 main.swift -o "$APP/Contents/MacOS/Tableau" -framework Cocoa -framework SwiftUI -framework ServiceManagement
+# pour tous les Mac (puces Apple et Intel)
+for a in arm64 x86_64; do
+  swiftc -O -swift-version 5 -target $a-apple-macos26.0 main.swift -o "Tableau-$a" -framework Cocoa -framework SwiftUI -framework ServiceManagement
+done
+lipo -create Tableau-arm64 Tableau-x86_64 -output "$APP/Contents/MacOS/Tableau" && rm Tableau-arm64 Tableau-x86_64
 cp tableaux.json "$APP/Contents/Resources/"
 cp images/*.jpg "$APP/Contents/Resources/images/"
 # icône : La Nuit étoilée dans un cadre de verre
@@ -36,5 +40,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 PLIST
 codesign --force --deep -s - "$APP"
 echo "OK : $APP prêt"
+# --zip : prépare Tableau.zip pour la page Releases de GitHub (sans l'installer)
+if [[ "$1" == "--zip" ]]; then rm -f Tableau.zip; ditto -c -k --keepParent "$APP" Tableau.zip; echo "Tableau.zip prêt"; exit 0; fi
 pkill -x Tableau || true
 rm -rf /Applications/Tableau.app && cp -R "$APP" /Applications/ && echo "Copié dans Applications"

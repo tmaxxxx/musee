@@ -17,22 +17,36 @@ Un widget de bureau pour macOS, en verre **Liquid Glass** : chaque jour, un tabl
 
 ## Installer
 
-Il faut **macOS 26 (Tahoe)** ou plus récent, et les outils de développement d'Apple (gratuits).
+Il faut un Mac sous **macOS 26 (Tahoe)** ou plus récent.
 
-1. Ouvrez le **Terminal** et installez les outils d'Apple si ce n'est pas déjà fait :
-   ```sh
-   xcode-select --install
-   ```
-2. Téléchargez le projet et construisez l'app :
-   ```sh
-   git clone https://github.com/tmaxxxx/tableau.git
-   cd tableau
-   ./construire.sh
-   ```
-   L'app est copiée dans **/Applications**. Lancez **Tableau** (Spotlight ou dossier Applications).
-3. Pour qu'il s'ouvre à chaque démarrage : clic droit sur le widget → **Ouvrir au démarrage**.
+### Le plus simple : une ligne à copier-coller
 
-Pour le désinstaller : clic droit → Quitter, puis supprimez `/Applications/Tableau.app` (et, si vous voulez, le cache `~/Library/Application Support/Tableau`).
+1. Ouvrez l'app **Terminal** (⌘ Espace, tapez « Terminal », Entrée).
+2. Collez cette ligne puis appuyez sur **Entrée** :
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/tmaxxxx/tableau/main/installer.sh | zsh
+```
+
+C'est tout : le widget apparaît en haut à gauche du bureau et s'ouvrira à chaque démarrage du Mac.
+
+### Ou en téléchargeant l'app
+
+1. Téléchargez **[Tableau.zip](https://github.com/tmaxxxx/tableau/releases/latest/download/Tableau.zip)** et ouvrez-le.
+2. Glissez **Tableau** dans le dossier **Applications**, puis ouvrez-le.
+3. La première fois, macOS dit qu'il ne peut pas vérifier l'app (elle n'est pas signée par Apple) : allez dans **Réglages Système → Confidentialité et sécurité**, tout en bas cliquez **Ouvrir quand même**.
+4. Pour qu'il s'ouvre à chaque démarrage : clic droit sur le widget → **Ouvrir au démarrage**.
+
+### Désinstaller
+
+Clic droit sur le widget → **Quitter**, puis mettez **Tableau** (dossier Applications) à la corbeille.
+
+### Pour les développeurs
+
+```sh
+git clone https://github.com/tmaxxxx/tableau.git && cd tableau && ./construire.sh
+```
+(il faut les outils d'Apple : `xcode-select --install`)
 
 ## Comment c'est fait
 
