@@ -1,4 +1,4 @@
-// Tableau — un widget de bureau en verre (Liquid Glass) : un tableau célèbre par jour,
+// Musée — un widget de bureau en verre (Liquid Glass) : un tableau célèbre par jour,
 // avec en dessous le titre, l'artiste, la date, le style et l'époque.
 // Posé en haut à gauche du bureau (déplaçable en le glissant), sous les fenêtres. Clic = voir le tableau en grand.
 // Clic droit : précédent / suivant / du jour, ouvrir au démarrage, quitter.
@@ -19,7 +19,7 @@ struct Oeuvre: Codable, Hashable {
 
 let ressources = Bundle.main.resourceURL!
 let cache: URL = {
-    let u = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("Tableau/images")
+    let u = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("Musee/images")
     try? FileManager.default.createDirectory(at: u, withIntermediateDirectories: true)
     return u
 }()
@@ -262,7 +262,7 @@ final class App: NSObject, NSApplicationDelegate {
     }
 }
 
-// MARK: - Icône (Tableau --icone sortie.png) : un tableau dans un cadre de verre
+// MARK: - Icône (Musee --icone sortie.png) : un tableau dans un cadre de verre
 
 struct Icone: View {
     let image: NSImage?
