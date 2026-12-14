@@ -1,0 +1,596 @@
+[
+ {
+  "titre": "La Joconde",
+  "artiste": "Léonard de Vinci",
+  "date": "1503–1519",
+  "style": "Haute Renaissance",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Musée du Louvre, Paris",
+  "image": "000.jpg"
+ },
+ {
+  "titre": "La Nuit étoilée",
+  "artiste": "Vincent van Gogh",
+  "date": "1889",
+  "style": "Postimpressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "MoMA, New York",
+  "image": "001.jpg"
+ },
+ {
+  "titre": "La Jeune Fille à la perle",
+  "artiste": "Johannes Vermeer",
+  "date": "vers 1665",
+  "style": "Siècle d'or néerlandais",
+  "epoque": "XVIIᵉ siècle",
+  "musee": "Mauritshuis, La Haye",
+  "image": "002.jpg"
+ },
+ {
+  "titre": "La Naissance de Vénus",
+  "artiste": "Sandro Botticelli",
+  "date": "vers 1485",
+  "style": "Première Renaissance",
+  "epoque": "XVᵉ siècle",
+  "musee": "Galerie des Offices, Florence",
+  "image": "003.jpg"
+ },
+ {
+  "titre": "Le Cri",
+  "artiste": "Edvard Munch",
+  "date": "1893",
+  "style": "Expressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Galerie nationale, Oslo",
+  "image": "004.jpg"
+ },
+ {
+  "titre": "La Grande Vague de Kanagawa",
+  "artiste": "Katsushika Hokusai",
+  "date": "vers 1831",
+  "style": "Ukiyo-e",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Estampe, Japon",
+  "image": "005.jpg"
+ },
+ {
+  "titre": "Le Baiser",
+  "artiste": "Gustav Klimt",
+  "date": "1907–1908",
+  "style": "Sécession viennoise",
+  "epoque": "XXᵉ siècle",
+  "musee": "Belvédère, Vienne",
+  "image": "006.jpg"
+ },
+ {
+  "titre": "Impression, soleil levant",
+  "artiste": "Claude Monet",
+  "date": "1872",
+  "style": "Impressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée Marmottan, Paris",
+  "image": "007.jpg"
+ },
+ {
+  "titre": "La Liberté guidant le peuple",
+  "artiste": "Eugène Delacroix",
+  "date": "1830",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée du Louvre, Paris",
+  "image": "008.jpg"
+ },
+ {
+  "titre": "Le Voyageur contemplant une mer de nuages",
+  "artiste": "Caspar David Friedrich",
+  "date": "vers 1818",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Kunsthalle, Hambourg",
+  "image": "009.jpg"
+ },
+ {
+  "titre": "La Ronde de nuit",
+  "artiste": "Rembrandt",
+  "date": "1642",
+  "style": "Baroque",
+  "epoque": "XVIIᵉ siècle",
+  "musee": "Rijksmuseum, Amsterdam",
+  "image": "010.jpg"
+ },
+ {
+  "titre": "Les Ménines",
+  "artiste": "Diego Velázquez",
+  "date": "1656",
+  "style": "Baroque",
+  "epoque": "XVIIᵉ siècle",
+  "musee": "Musée du Prado, Madrid",
+  "image": "011.jpg"
+ },
+ {
+  "titre": "Le Jardin des délices",
+  "artiste": "Jérôme Bosch",
+  "date": "vers 1490–1510",
+  "style": "Primitifs flamands",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Musée du Prado, Madrid",
+  "image": "012.jpg"
+ },
+ {
+  "titre": "La Création d'Adam",
+  "artiste": "Michel-Ange",
+  "date": "vers 1512",
+  "style": "Haute Renaissance",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Chapelle Sixtine, Rome",
+  "image": "013.jpg"
+ },
+ {
+  "titre": "L'École d'Athènes",
+  "artiste": "Raphaël",
+  "date": "1509–1511",
+  "style": "Haute Renaissance",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Musées du Vatican, Rome",
+  "image": "014.jpg"
+ },
+ {
+  "titre": "Le Radeau de La Méduse",
+  "artiste": "Théodore Géricault",
+  "date": "1818–1819",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée du Louvre, Paris",
+  "image": "015.jpg"
+ },
+ {
+  "titre": "Un dimanche après-midi à l'île de la Grande Jatte",
+  "artiste": "Georges Seurat",
+  "date": "1884–1886",
+  "style": "Pointillisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Art Institute, Chicago",
+  "image": "016.jpg"
+ },
+ {
+  "titre": "Bal du moulin de la Galette",
+  "artiste": "Pierre-Auguste Renoir",
+  "date": "1876",
+  "style": "Impressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "017.jpg"
+ },
+ {
+  "titre": "Le Déjeuner sur l'herbe",
+  "artiste": "Édouard Manet",
+  "date": "1863",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "018.jpg"
+ },
+ {
+  "titre": "Olympia",
+  "artiste": "Édouard Manet",
+  "date": "1863",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "019.jpg"
+ },
+ {
+  "titre": "Terrasse du café le soir",
+  "artiste": "Vincent van Gogh",
+  "date": "1888",
+  "style": "Postimpressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée Kröller-Müller, Otterlo",
+  "image": "020.jpg"
+ },
+ {
+  "titre": "Tres de Mayo",
+  "artiste": "Francisco de Goya",
+  "date": "1814",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée du Prado, Madrid",
+  "image": "021.jpg"
+ },
+ {
+  "titre": "Saturne dévorant un de ses fils",
+  "artiste": "Francisco de Goya",
+  "date": "1819–1823",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée du Prado, Madrid",
+  "image": "022.jpg"
+ },
+ {
+  "titre": "La Tour de Babel",
+  "artiste": "Pieter Bruegel l'Ancien",
+  "date": "1563",
+  "style": "Renaissance flamande",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Kunsthistorisches Museum, Vienne",
+  "image": "023.jpg"
+ },
+ {
+  "titre": "Chasseurs dans la neige",
+  "artiste": "Pieter Bruegel l'Ancien",
+  "date": "1565",
+  "style": "Renaissance flamande",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Kunsthistorisches Museum, Vienne",
+  "image": "024.jpg"
+ },
+ {
+  "titre": "Les Époux Arnolfini",
+  "artiste": "Jan van Eyck",
+  "date": "1434",
+  "style": "Primitifs flamands",
+  "epoque": "XVᵉ siècle",
+  "musee": "National Gallery, Londres",
+  "image": "025.jpg"
+ },
+ {
+  "titre": "Le Sacre de Napoléon",
+  "artiste": "Jacques-Louis David",
+  "date": "1805–1807",
+  "style": "Néoclassicisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée du Louvre, Paris",
+  "image": "026.jpg"
+ },
+ {
+  "titre": "La Mort de Marat",
+  "artiste": "Jacques-Louis David",
+  "date": "1793",
+  "style": "Néoclassicisme",
+  "epoque": "XVIIIᵉ siècle",
+  "musee": "Musées royaux, Bruxelles",
+  "image": "027.jpg"
+ },
+ {
+  "titre": "Le Serment des Horaces",
+  "artiste": "Jacques-Louis David",
+  "date": "1784",
+  "style": "Néoclassicisme",
+  "epoque": "XVIIIᵉ siècle",
+  "musee": "Musée du Louvre, Paris",
+  "image": "028.jpg"
+ },
+ {
+  "titre": "La Grande Odalisque",
+  "artiste": "Jean-Auguste-Dominique Ingres",
+  "date": "1814",
+  "style": "Néoclassicisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée du Louvre, Paris",
+  "image": "029.jpg"
+ },
+ {
+  "titre": "Les Joueurs de cartes",
+  "artiste": "Paul Cézanne",
+  "date": "1890–1895",
+  "style": "Postimpressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "030.jpg"
+ },
+ {
+  "titre": "La Dame de Shalott",
+  "artiste": "John William Waterhouse",
+  "date": "1888",
+  "style": "Préraphaélisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Tate Britain, Londres",
+  "image": "032.jpg"
+ },
+ {
+  "titre": "La Vocation de saint Matthieu",
+  "artiste": "Le Caravage",
+  "date": "1599–1600",
+  "style": "Baroque",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Saint-Louis-des-Français, Rome",
+  "image": "033.jpg"
+ },
+ {
+  "titre": "Judith décapitant Holopherne",
+  "artiste": "Le Caravage",
+  "date": "vers 1599",
+  "style": "Baroque",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Palais Barberini, Rome",
+  "image": "034.jpg"
+ },
+ {
+  "titre": "Le Dernier Voyage du Téméraire",
+  "artiste": "William Turner",
+  "date": "1839",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "National Gallery, Londres",
+  "image": "035.jpg"
+ },
+ {
+  "titre": "La Charrette de foin",
+  "artiste": "John Constable",
+  "date": "1821",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "National Gallery, Londres",
+  "image": "036.jpg"
+ },
+ {
+  "titre": "L'Angélus",
+  "artiste": "Jean-François Millet",
+  "date": "1857–1859",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "037.jpg"
+ },
+ {
+  "titre": "Des glaneuses",
+  "artiste": "Jean-François Millet",
+  "date": "1857",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "038.jpg"
+ },
+ {
+  "titre": "Un enterrement à Ornans",
+  "artiste": "Gustave Courbet",
+  "date": "1849–1850",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "039.jpg"
+ },
+ {
+  "titre": "Le Désespéré",
+  "artiste": "Gustave Courbet",
+  "date": "1843–1845",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Collection privée",
+  "image": "040.jpg"
+ },
+ {
+  "titre": "L'Absinthe",
+  "artiste": "Edgar Degas",
+  "date": "1875–1876",
+  "style": "Impressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "041.jpg"
+ },
+ {
+  "titre": "Un bar aux Folies Bergère",
+  "artiste": "Édouard Manet",
+  "date": "1882",
+  "style": "Impressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Courtauld Gallery, Londres",
+  "image": "042.jpg"
+ },
+ {
+  "titre": "La Pie",
+  "artiste": "Claude Monet",
+  "date": "1868–1869",
+  "style": "Impressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "043.jpg"
+ },
+ {
+  "titre": "La Promenade, la femme à l'ombrelle",
+  "artiste": "Claude Monet",
+  "date": "1875",
+  "style": "Impressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "National Gallery of Art, Washington",
+  "image": "044.jpg"
+ },
+ {
+  "titre": "D'où venons-nous ? Que sommes-nous ? Où allons-nous ?",
+  "artiste": "Paul Gauguin",
+  "date": "1897–1898",
+  "style": "Postimpressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Museum of Fine Arts, Boston",
+  "image": "045.jpg"
+ },
+ {
+  "titre": "La Bohémienne endormie",
+  "artiste": "Henri Rousseau",
+  "date": "1897",
+  "style": "Art naïf",
+  "epoque": "XIXᵉ siècle",
+  "musee": "MoMA, New York",
+  "image": "046.jpg"
+ },
+ {
+  "titre": "Composition en rouge, bleu et jaune",
+  "artiste": "Piet Mondrian",
+  "date": "1930",
+  "style": "De Stijl",
+  "epoque": "XXᵉ siècle",
+  "musee": "Kunsthaus, Zurich",
+  "image": "047.jpg"
+ },
+ {
+  "titre": "Le Fifre",
+  "artiste": "Édouard Manet",
+  "date": "1866",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "048.jpg"
+ },
+ {
+  "titre": "Les Raboteurs de parquet",
+  "artiste": "Gustave Caillebotte",
+  "date": "1875",
+  "style": "Réalisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée d'Orsay, Paris",
+  "image": "049.jpg"
+ },
+ {
+  "titre": "Rue de Paris, temps de pluie",
+  "artiste": "Gustave Caillebotte",
+  "date": "1877",
+  "style": "Impressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Art Institute, Chicago",
+  "image": "050.jpg"
+ },
+ {
+  "titre": "L'Île des morts",
+  "artiste": "Arnold Böcklin",
+  "date": "1880",
+  "style": "Symbolisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Kunstmuseum, Bâle",
+  "image": "051.jpg"
+ },
+ {
+  "titre": "L'Ange déchu",
+  "artiste": "Alexandre Cabanel",
+  "date": "1847",
+  "style": "Académisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée Fabre, Montpellier",
+  "image": "053.jpg"
+ },
+ {
+  "titre": "La Chute des anges rebelles",
+  "artiste": "Pieter Bruegel l'Ancien",
+  "date": "1562",
+  "style": "Renaissance flamande",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Musées royaux, Bruxelles",
+  "image": "054.jpg"
+ },
+ {
+  "titre": "Le Printemps",
+  "artiste": "Sandro Botticelli",
+  "date": "vers 1480",
+  "style": "Première Renaissance",
+  "epoque": "XVᵉ siècle",
+  "musee": "Galerie des Offices, Florence",
+  "image": "055.jpg"
+ },
+ {
+  "titre": "La Cène",
+  "artiste": "Léonard de Vinci",
+  "date": "1495–1498",
+  "style": "Haute Renaissance",
+  "epoque": "XVᵉ siècle",
+  "musee": "Santa Maria delle Grazie, Milan",
+  "image": "056.jpg"
+ },
+ {
+  "titre": "American Gothic",
+  "artiste": "Grant Wood",
+  "date": "1930",
+  "style": "Régionalisme",
+  "epoque": "XXᵉ siècle",
+  "musee": "Art Institute, Chicago",
+  "image": "057.jpg"
+ },
+ {
+  "titre": "Vue de Delft",
+  "artiste": "Johannes Vermeer",
+  "date": "1660–1661",
+  "style": "Siècle d'or néerlandais",
+  "epoque": "XVIIᵉ siècle",
+  "musee": "Mauritshuis, La Haye",
+  "image": "058.jpg"
+ },
+ {
+  "titre": "La Laitière",
+  "artiste": "Johannes Vermeer",
+  "date": "vers 1658",
+  "style": "Siècle d'or néerlandais",
+  "epoque": "XVIIᵉ siècle",
+  "musee": "Rijksmuseum, Amsterdam",
+  "image": "059.jpg"
+ },
+ {
+  "titre": "Autoportrait à l'oreille bandée",
+  "artiste": "Vincent van Gogh",
+  "date": "1889",
+  "style": "Postimpressionnisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Courtauld Gallery, Londres",
+  "image": "060.jpg"
+ },
+ {
+  "titre": "La Danse",
+  "artiste": "Henri Matisse",
+  "date": "1910",
+  "style": "Fauvisme",
+  "epoque": "XXᵉ siècle",
+  "musee": "Musée de l'Ermitage, Saint-Pétersbourg",
+  "image": "061.jpg"
+ },
+ {
+  "titre": "Vénus d'Urbino",
+  "artiste": "Titien",
+  "date": "1538",
+  "style": "Renaissance vénitienne",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Galerie des Offices, Florence",
+  "image": "062.jpg"
+ },
+ {
+  "titre": "La Tempête",
+  "artiste": "Giorgione",
+  "date": "vers 1508",
+  "style": "Renaissance vénitienne",
+  "epoque": "XVIᵉ siècle",
+  "musee": "Galleria dell'Accademia, Venise",
+  "image": "063.jpg"
+ },
+ {
+  "titre": "Le Fuji par temps clair",
+  "artiste": "Katsushika Hokusai",
+  "date": "vers 1831",
+  "style": "Ukiyo-e",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Estampe, Japon",
+  "image": "064.jpg"
+ },
+ {
+  "titre": "Les Nymphéas",
+  "artiste": "Claude Monet",
+  "date": "1914–1926",
+  "style": "Impressionnisme",
+  "epoque": "XXᵉ siècle",
+  "musee": "Musée de l'Orangerie, Paris",
+  "image": "065.jpg"
+ },
+ {
+  "titre": "Saint Michel terrassant les anges rebelles",
+  "artiste": "Luca Giordano",
+  "date": "vers 1666",
+  "style": "Baroque",
+  "epoque": "XVIIᵉ siècle",
+  "musee": "Kunsthistorisches Museum, Vienne",
+  "image": "067.jpg"
+ },
+ {
+  "titre": "Le Dernier Jour de Pompéi",
+  "artiste": "Karl Brioullov",
+  "date": "1830–1833",
+  "style": "Romantisme",
+  "epoque": "XIXᵉ siècle",
+  "musee": "Musée russe, Saint-Pétersbourg",
+  "image": "070.jpg"
+ }
+]

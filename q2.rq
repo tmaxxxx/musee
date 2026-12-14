@@ -1,0 +1,2 @@
+# Requête Wikidata (query.wikidata.org) qui a donné q2.csv : les tableaux présents sur au moins 10 Wikipédias
+SELECT ?p ?liens WHERE { ?p wdt:P31 wd:Q3305213 . ?p wikibase:sitelinks ?liens . FILTER(?liens > 9) }
